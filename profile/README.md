@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://share.google/oeRODOvJqqFtkXRlb">
+  <a href="https://share.google/rzm4XLnbKpX9mPj4Q">
     <img src="https://github.com/user-attachments/assets/f53d36ed-adae-458e-9028-6664e9979f04" alt="Latest Release" />
   </a>
 </p>
